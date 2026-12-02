@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyriac & Associates</title>
+<meta name="description" content="Cyriac & Associates, Chartered Accountants, Thiruvananthapuram and Kochi. Assurance, taxation, business support, management reporting and regulatory services.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE established professional practice: quiet, exact, assured
+   IDEA a firm's front office: a navy facade with classical columns, facts set out like a prospectus
+   PICTURE a fine-line colonnade across a tall navy hero, with a white register of facts overlapping its base
+   COLOUR white, navy #0b2d4f, CA India blue #1b5a8c, pale blue #f2f6fa; no other hues
+   TYPE Literata 600 for headings, Inter for text and interface
+   LAYOUT utility strip, sticky header with six pages, each page opening on a navy title band */
+:root,:root[data-theme]{color-scheme:light;--bg:#fff;--ink:#14202f;--mute:#556274;--rule:#dfe5ec;--blue:#1b5a8c;--navy:#0b2d4f;--deep:#082340;--tint:#f2f6fa}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%}
+a{color:var(--blue)}
+h1,h2,h3,h4{font-family:Literata,Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.015em;line-height:1.14;margin:0;text-wrap:balance;color:var(--navy)}
+h2{font-size:clamp(30px,3.4vw,44px)}
+h3{font-size:21px;line-height:1.3}
+h4{font-size:18px;line-height:1.3}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:1200px;margin:0 auto}
+.narrow{max-width:820px;margin:0 auto}
+.band{padding-block:clamp(56px,7vw,104px);padding-inline:max(5vw,16px)}
+.tint{background:var(--tint)}
+.lead{font-size:18px;color:var(--mute);max-width:64ch}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:14px 56px;align-items:end;margin-bottom:44px}
+.eyebrow{font-weight:600;color:var(--blue);font-size:15px;margin-bottom:12px}
+:focus-visible{outline:3px solid #6aa5dc;outline-offset:2px}
+.view{display:none}.view.on{display:block}
+
+.strip{background:var(--deep);color:#c9d8e8;font-size:14px;padding:8px max(5vw,16px)}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+.strip a,.strip span{color:#c9d8e8;text-decoration:none;white-space:nowrap}
+.strip a:hover{color:#fff}
+.strip .l{display:flex;flex-wrap:wrap;gap:6px 22px}
+
+.hdr{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--rule);padding:10px max(5vw,16px)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{height:52px;width:auto}
+.brand .sep{width:1px;height:40px;background:var(--rule)}
+.brand b{display:block;font:600 21px/1.15 Literata,Georgia,serif;color:var(--navy)}
+.brand small{display:block;font-size:13px;color:var(--mute)}
+.menu{display:flex;align-items:center;gap:2px}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;border-bottom:2px solid transparent}
+.menu a:hover{color:var(--blue)}
+.menu a.cur{color:var(--blue);border-bottom-color:var(--blue)}
+.menu a.cta{background:var(--blue);color:#fff;border-radius:4px;padding:0 20px;margin-left:10px;border:0}
+.menu a.cta:hover{background:var(--navy)}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--rule);background:#fff;border-radius:4px;cursor:pointer;align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--navy);position:relative;content:""}
+.burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
+
+.hero{position:relative;background:var(--navy);overflow:hidden;padding:clamp(80px,11vw,160px) max(5vw,16px) clamp(150px,15vw,200px)}
+.hero svg.cols,.ph svg.cols{position:absolute;right:-4%;bottom:0;height:100%;width:52%;max-width:800px}
+.hero .wrap,.ph .wrap{position:relative}
+.hero .txt{max-width:680px}
+.hero .kick{color:#9fc0e0;font-size:16px;font-weight:500}
+.hero h1{font-size:clamp(42px,6vw,76px);margin-top:16px;color:#fff;line-height:1.08}
+.hero p.sub{margin-top:24px;font-size:19px;color:#d3e0ee;max-width:58ch}
+.hero p.sub b{font:600 22px/1.35 Literata,Georgia,serif;color:#fff}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:4px;font:600 15px Inter,system-ui,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap}
+.btn.w{background:#fff;color:var(--navy)}.btn.w:hover{background:#e7eff8}
+.btn.o{border-color:#ffffff80;color:#fff}.btn.o:hover{border-color:#fff;background:#ffffff14}
+.btn.b{background:var(--blue);color:#fff}.btn.b:hover{background:var(--navy)}
+.btn.l{border-color:var(--blue);color:var(--blue);background:#fff}.btn.l:hover{background:var(--tint)}
+
+.factswrap{padding-inline:max(5vw,16px)}
+.facts{position:relative;z-index:2;margin:-84px auto 0;max-width:1200px;background:#fff;border:1px solid var(--rule);box-shadow:0 18px 40px -24px #0b2d4f55;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.facts>div{padding:30px 28px;border-left:1px solid var(--rule)}
+.facts>div:first-child{border-left:0}
+.facts b{display:block;font:600 clamp(26px,2.8vw,36px)/1.1 Literata,Georgia,serif;color:var(--navy)}
+.facts span{display:block;margin-top:8px;color:var(--mute);font-size:14px}
+
+.ph{position:relative;background:var(--navy);overflow:hidden;padding:clamp(56px,7vw,96px) max(5vw,16px)}
+.ph svg.cols{opacity:.7;width:38%}
+.ph h1{color:#fff;font-size:clamp(34px,4.4vw,54px)}
+.ph p{color:#d3e0ee;font-size:18px;margin-top:14px;max-width:60ch}
+.crumb{font-size:14px;color:#9fc0e0;margin-bottom:16px}
+.crumb a{color:#9fc0e0}
+
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px 72px;align-items:start}
+.prose p{color:var(--mute);font-size:17px}
+.prose p+p{margin-top:16px}
+.prose h2{margin-bottom:22px}
+.vals{border-top:1px solid var(--rule)}
+.vals li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.vals svg,.svc svg,.direct svg{width:44px;height:44px}
+.vals b{display:block;font:600 18px/1.3 Literata,Georgia,serif;color:var(--navy)}
+.vals span{display:block;margin-top:4px;color:var(--mute);font-size:15px}
+
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.svc li{background:#fff;border:1px solid var(--rule);border-radius:4px;padding:32px 28px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,box-shadow .2s}
+.svc li:hover{border-color:#b9cce0;box-shadow:0 14px 30px -22px #0b2d4f66}
+.svc p{color:var(--mute);font-size:15px}
+@media(min-width:1041px){.svc.five{grid-template-columns:repeat(6,minmax(0,1fr))}.svc.five>li{grid-column:span 2}.svc.five>li:nth-child(n+4){grid-column:span 3}}
+.svc .pts{display:grid;gap:6px;font-size:15px;margin-top:4px}
+.svc .pts li,.ticks li{border:0;padding:0 0 0 20px;position:relative;display:block;background:none;box-shadow:none}
+.svc .pts li::before,.ticks li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--blue)}
+.more{margin-top:auto;padding-top:14px;font-weight:600;font-size:15px;text-decoration:none}
+.more:hover{text-decoration:underline}
+
+.pcard{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;padding:44px;background:#fff;border:1px solid var(--rule);border-radius:4px}
+.pcard+.pcard{margin-top:28px}
+.mono{display:flex;align-items:center;justify-content:center;width:120px;height:120px;border-radius:50%;background:var(--tint);border:1px solid var(--rule);font:600 40px Literata,Georgia,serif;color:var(--blue);margin-bottom:20px}
+.pcard .side h3{font-size:24px}
+.pcard .side .q{color:var(--mute);margin-top:4px}
+.pcard .side dl{margin:18px 0 0;display:grid;gap:8px;font-size:15px}
+.pcard .side dt{color:var(--mute);font-size:13px}
+.pcard .side dd{margin:0;overflow-wrap:anywhere}
+.pcard .bio p{font-size:17px;color:#34435a}
+.pcard .bio p+p{margin-top:14px}
+.pmini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px;border:1px solid var(--rule);margin-bottom:20px}
+.pmini .photo{margin:0}
+.pmini article{display:grid;grid-template-columns:130px minmax(0,1fr);gap:20px;padding:28px;border:1px solid var(--rule);border-radius:4px;background:#fff}
+.pmini .mono{width:76px;height:76px;font-size:26px;margin:0}
+.pmini p{color:var(--mute);font-size:15px;margin-top:8px}
+
+.sdetail{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start}
+.sdetail .intro{font-size:18px;color:#34435a}
+.sdetail h3{margin:36px 0 10px}
+.sdetail .sub{color:var(--mute);margin-bottom:14px}
+.ticks{display:grid;gap:9px}
+.cols2{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 32px}
+.snav{border:1px solid var(--rule);border-radius:4px;padding:24px;position:sticky;top:100px;background:#fff}
+.snav h4{margin-bottom:12px}
+.snav a{display:block;padding:9px 0;border-top:1px solid var(--rule);text-decoration:none;color:var(--ink);font-size:15px}
+.snav a.cur{color:var(--blue);font-weight:600}
+.snav a:hover{color:var(--blue)}
+
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.posts article{border:1px solid var(--rule);border-radius:4px;background:#fff;padding:28px;display:flex;flex-direction:column;gap:12px}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--blue);background:var(--tint);border-radius:999px;padding:4px 12px}
+.posts .meta,.post .meta{font-size:14px;color:var(--mute)}
+.posts p{color:var(--mute);font-size:15px}
+.post .body p{font-size:17px;color:#34435a;margin-top:16px}
+.post .body h3{margin-top:32px}
+.post .body .ticks{margin-top:14px;font-size:17px;color:#34435a}
+.post .note{margin-top:36px;padding:18px 20px;border-left:3px solid var(--blue);background:var(--tint);font-size:15px;color:var(--mute)}
+.scroll{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;color:var(--navy);background:var(--tint)}
+
+.offices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.office{border:1px solid var(--rule);border-radius:4px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.office .in{padding:30px}
+.office .role{color:var(--mute);font-size:14px;margin-top:4px}
+.office address{font-style:normal;margin-top:16px}
+.office dl{margin:18px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:15px}
+.office dt{color:var(--mute)}.office dd{margin:0;overflow-wrap:anywhere}
+.map{position:relative;height:280px;background:var(--tint);border-top:1px solid var(--rule);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;margin-top:auto}
+.map svg{width:44px;height:44px}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.maplink{display:flex;padding:14px 30px;border-top:1px solid var(--rule);font-weight:600;font-size:15px;text-decoration:none}
+.hours{display:flex;flex-wrap:wrap;gap:10px 40px;margin-top:28px;padding:22px 30px;border:1px solid var(--rule);border-radius:4px;background:#fff}
+.hours b{color:var(--navy)}
+.nw{white-space:nowrap}
+
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px 72px;align-items:start}
+.direct{margin-top:28px;display:grid;gap:18px}
+.direct div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center}
+.direct span{display:block;color:var(--mute);font-size:14px}
+.direct a{font-weight:600;text-decoration:none}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px;padding:32px;border:1px solid var(--rule);border-radius:4px;background:#fff;box-shadow:0 18px 40px -30px #0b2d4f55}
+.f{display:grid;gap:6px}.f.full{grid-column:1/-1}
+label{font-size:14px;font-weight:600}
+label i{color:var(--blue);font-style:normal}
+input,select,textarea{font:16px/1.4 Inter,system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid #c5d0dc;border-radius:4px;padding:11px 12px;min-height:48px;width:100%}
+textarea{min-height:130px;resize:vertical}
+.fbtn{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}
+.note{color:var(--mute);font-size:14px}
+.out{grid-column:1/-1;border:1px solid var(--rule);border-left:3px solid var(--blue);padding:16px;border-radius:4px;display:none;gap:10px}
+.out.on{display:grid}
+.out pre{margin:0;white-space:pre-wrap;font:14px/1.5 Inter,system-ui,sans-serif;max-height:220px;overflow:auto;background:var(--tint);padding:12px;border-radius:4px}
+.out .row{display:flex;flex-wrap:wrap;gap:10px}
+
+.closing{background:var(--navy);text-align:left}
+.closing .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.closing h2{color:#fff}
+.closing p{color:#d3e0ee;margin-top:10px;font-size:17px}
+
+footer{background:var(--deep);color:#b8c9db;font-size:15px}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,.8fr) minmax(0,1.3fr);gap:32px 48px}
+footer h4{margin:0 0 14px;font-size:16px;color:#fff}
+footer ul{display:grid;gap:8px}
+footer a{color:#b8c9db;text-decoration:none}
+footer a:hover{color:#fff}
+.flogo{display:inline-flex;background:#fff;border-radius:4px;padding:8px 12px;margin-bottom:16px}
+.flogo img{height:46px;width:auto}
+.base{border-top:1px solid #ffffff22;margin-top:40px;padding-top:20px;display:grid;gap:10px;font-size:13px;color:#93a9c0}
+.wa{position:fixed;right:18px;bottom:18px;z-index:20;width:54px;height:54px;border-radius:50%;background:#1f9d55;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -8px #0008}
+.wa svg{width:28px;height:28px}
+
+@media(max-width:1040px){.svc,.posts{grid-template-columns:repeat(2,minmax(0,1fr))}footer .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sdetail{grid-template-columns:minmax(0,1fr)}.snav{position:static}}
+@media(max-width:900px){.burger{display:inline-flex}.menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--rule);flex-direction:column;align-items:stretch;padding:8px max(5vw,16px) 16px}.menu.open{display:flex}.menu a{padding:0 4px;border-bottom:1px solid var(--rule)}.menu a.cta{margin:12px 0 0;justify-content:center}.head,.two,.contact,.offices,.pmini{grid-template-columns:minmax(0,1fr)}.pcard{grid-template-columns:minmax(0,1fr);padding:28px;gap:24px}.pcard .photo{max-width:240px}.hero svg.cols{opacity:.5;width:90%}.ph svg.cols{opacity:.35;width:70%}}
+@media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}.facts>div{border-left:0}.facts>div+div{border-top:1px solid var(--rule)}.strip .r{display:none}.brand img{height:42px}.brand b{font-size:17px}.brand small{font-size:12px}.svc,.posts,footer .cols,.cols2{grid-template-columns:minmax(0,1fr)}.facts>div{padding:18px 16px}.facts b{font-size:22px}form{grid-template-columns:minmax(0,1fr);padding:20px}.hero svg.cols{width:130%;right:-40%;opacity:.35}.pmini article{grid-template-columns:96px minmax(0,1fr);padding:20px;gap:16px}table{font-size:13px}th,td{padding:8px 6px}}
+</style>
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+  <div class="l"><span>We Serve You Better</span></div>
+  <span class="r">Established 2012</span>
+</div></div>
+
+<header class="hdr"><div class="wrap">
+  <a class="brand" href="#home">
+    <img src="logo.png" alt="CA India" width="69" height="52">
+    <span class="sep" aria-hidden="true"></span>
+    <span><b>Cyriac &amp; Associates</b><small>Chartered Accountants</small></span>
+  </a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  <nav class="menu" id="menu" aria-label="Main">
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#about" data-nav="about">About</a>
+    <a href="#partners" data-nav="partners">Partners</a>
+    <a href="#services" data-nav="services">Services</a>
+    <a href="#blog" data-nav="blog">Blog</a>
+    <a class="cta" href="#contact" data-nav="contact">Contact</a>
+  </nav>
+</div></header>
+
+<main>
+<!-- HOME -->
+<div class="view" data-view="home">
+  <section class="hero">
+    <svg class="cols" viewBox="0 0 800 560" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg>
+    <div class="wrap"><div class="txt">
+      <p class="kick">Chartered Accountants, Thiruvananthapuram and Kochi</p>
+      <h1>We Serve You Better</h1>
+      <p class="sub"><b>Assurance, taxation and business advisory for companies, government bodies, institutions and individuals.</b></p>
+      <p class="sub" style="margin-top:12px">Cyriac &amp; Associates is a professional accounting firm with offices in Thiruvananthapuram and Kochi, working in audit, tax, accounting and regulatory matters.</p>
+      <div class="ctas"><a class="btn w" href="#services">Our services</a><a class="btn o" href="#contact">Get in touch</a></div>
+    </div></div>
+  </section>
+  <div class="factswrap"><div class="facts">
+    <div><b>2 offices</b><span>Thiruvananthapuram and Kochi</span></div>
+    <div><b>6 service lines</b><span>From statutory audit to NRI services</span></div>
+    <div><b>Since 2012</b><span>Year the firm was established</span></div>
+  </div></div>
+
+  <section class="band"><div class="wrap two">
+    <div class="prose">
+      <p class="eyebrow">About the firm</p>
+      <h2>A professional firm committed to dependable, timely, high-quality work</h2>
+      <p>Cyriac &amp; Associates provides services in accounting and finance, management reporting, taxation, financial audits and management consultancy. Established in 2012, the firm was founded by Chartered Accountants who gained their experience with Big Four accounting and consulting firms and with multinational corporates.</p>
+      <p>We work proactively, keep our advice practical, and shape each assignment around the commercial realities of the client. Every engagement is led by a partner from start to finish.</p>
+      <p style="margin-top:26px"><a class="btn l" href="#about">More about the firm</a></p>
+    </div>
+    <ul class="vals" data-fill="vals"></ul>
+  </div></section>
+
+  <section class="band tint"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">What we do</p><h2>Our core services</h2></div>
+      <p class="lead">Six areas of practice, covering audit, accounting, taxation, regulatory matters and the needs of non-resident Indians.</p></div>
+    <ul class="svc" data-fill="svcHome"></ul>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Leadership</p><h2>Our partners</h2></div>
+      <p class="lead">The firm is led by two Fellow Chartered Accountants whose experience spans professional practice and industry.</p></div>
+    <div class="pmini" data-fill="pmini"></div>
+  </div></section>
+
+  <section class="band tint"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Blog and insights</p><h2>Recent tax and GST developments</h2></div>
+      <p class="lead">Short notes from the firm on changes in income tax and GST that affect businesses and individuals.</p></div>
+    <div class="posts" data-fill="postsHome"></div>
+    <p style="margin-top:32px"><a class="btn l" href="#blog">All articles</a></p>
+  </div></section>
+</div>
+
+<!-- ABOUT -->
+<div class="view" data-view="about">
+  <section class="ph"><svg class="cols" viewBox="0 0 800 560" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="wrap">
+    <p class="crumb"><a href="#home">Home</a> / About</p>
+    <h1>About the firm</h1>
+    <p>A firm of Chartered Accountants established in 2012, with offices in Thiruvananthapuram and Kochi.</p>
+  </div></section>
+  <section class="band"><div class="wrap two">
+    <div class="prose">
+      <h2>Our firm</h2>
+      <p>Cyriac &amp; Associates, Chartered Accountants, is a professional accounting firm with its head office at Kowdiar, Thiruvananthapuram and a branch office at Maradu, Kochi.</p>
+      <p>The firm was established in 2012 by Chartered Accountants who gained their expertise working with Big Four consulting and accounting firms and with multinational corporates. That background shapes how we work today: with the discipline of a large firm and the direct partner attention of a small one.</p>
+      <p>Our clients include listed and unlisted companies, state government departments and missions, public sector undertakings, societies and trusts, partnership firms, and individuals in India and abroad. We serve them across assurance, taxation, controllership and business support, management reporting, regulatory matters and services for non-resident Indians.</p>
+    </div>
+    <div class="prose">
+      <h2>Our approach</h2>
+      <p>We provide our services proactively, with a client-focused philosophy and the highest standards of integrity.</p>
+      <p>Our solutions are practical and tailored to the specific requirements of each client, taking commercial and business factors into account alongside the technical position.</p>
+      <p>We follow established best practices in planning, documentation and review, so that work is delivered efficiently and on time.</p>
+    </div>
+  </div></section>
+  <section class="band tint"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">What guides us</p><h2>Our core values</h2></div>
+      <p class="lead">These principles guide our work and our relationships with clients, regulators and one another.</p></div>
+    <ul class="svc" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))" data-fill="values"></ul>
+  </div></section>
+  <section class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Leadership</p><h2>Led by experienced partners</h2></div>
+      <p class="lead">Every engagement is planned, supervised and signed off by a partner.</p></div>
+    <div class="pmini" data-fill="pmini"></div>
+  </div></section>
+</div>
+
+<!-- PARTNERS -->
+<div class="view" data-view="partners">
+  <section class="ph"><svg class="cols" viewBox="0 0 800 560" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="wrap">
+    <p class="crumb"><a href="#home">Home</a> / Partners</p>
+    <h1>Our partners</h1>
+    <p>The firm is led by two Fellow Members of the Institute of Chartered Accountants of India.</p>
+  </div></section>
+  <section class="band tint"><div class="wrap" data-fill="partners"></div></section>
+</div>
+
+<!-- SERVICES -->
+<div class="view" data-view="services">
+  <section class="ph"><svg class="cols" viewBox="0 0 800 560" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="wrap">
+    <p class="crumb"><a href="#home">Home</a> / Services</p>
+    <h1>Our services</h1>
+    <p>A full range of assurance, tax, accounting and regulatory services for businesses, institutions and individuals.</p>
+  </div></section>
+  <section class="band tint"><div class="wrap"><ul class="svc" data-fill="svcAll"></ul></div></section>
+</div>
+<div class="view" data-view="svc">
+  <section class="ph"><svg class="cols" viewBox="0 0 800 560" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="wrap">
+    <p class="crumb"><a href="#home">Home</a> / <a href="#services">Services</a></p>
+    <h1 id="svcTitle"></h1><p id="svcLead"></p>
+  </div></section>
+  <section class="band"><div class="wrap sdetail"><div id="svcBody"></div><aside class="snav" id="svcNav"></aside></div></section>
+</div>
+
+<!-- BLOG -->
+<div class="view" data-view="blog">
+  <section class="ph"><svg class="cols" viewBox="0 0 800 560" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="wrap">
+    <p class="crumb"><a href="#home">Home</a> / Blog</p>
+    <h1>Blog and insights</h1>
+    <p>Notes on recent developments in income tax and GST, written for business owners, finance teams and individual taxpayers.</p>
+  </div></section>
+  <section class="band tint"><div class="wrap"><div class="posts" data-fill="postsAll"></div></div></section>
+</div>
+<div class="view" data-view="post">
+  <section class="ph"><div class="wrap narrow">
+    <p class="crumb"><a href="#home">Home</a> / <a href="#blog">Blog</a></p>
+    <h1 id="postTitle" style="font-size:clamp(30px,3.8vw,44px)"></h1><p id="postMeta" style="font-size:15px"></p>
+  </div></section>
+  <section class="band"><div class="narrow post"><div class="body" id="postBody"></div>
+    <p class="note">This note is a general summary prepared by Cyriac &amp; Associates for information only, as of December 2026. It is not professional advice. Please refer to the relevant Act, rules, notifications and circulars, or consult us, before acting on it.</p>
+    <p style="margin-top:28px"><a class="btn l" href="#blog">Back to all articles</a></p>
+  </div></section>
+</div>
+
+<!-- CONTACT -->
+<div class="view" data-view="contact">
+  <section class="ph"><svg class="cols" viewBox="0 0 800 560" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="wrap">
+    <p class="crumb"><a href="#home">Home</a> / Contact</p>
+    <h1>Contact us</h1>
+    <p>Reach either office by phone or email, or write to us using the form below.</p>
+  </div></section>
+  <section class="band tint"><div class="wrap">
+    <div class="offices">
+      <article class="office">
+        <div class="in"><h3>Thiruvananthapuram office</h3><span class="role">Head office</span>
+          <address>195C, Sree Chithra Nagar B Lane<br>Kowdiar, Thiruvananthapuram<br>Kerala <span class="nw">695 003</span></address>
+          <dl><dt>Phone</dt><dd><a class="nw" href="tel:+919947445870">+91 99474 45870</a></dd><dt>Email</dt><dd><a href="mailto:jim@cyriacassociates.com">jim@cyriacassociates.com</a></dd></dl>
+        </div>
+        <div class="map" data-map="tvm"></div>
+        <a class="maplink" data-maplink="tvm" href="#">Open in Google Maps</a>
+      </article>
+      <article class="office">
+        <div class="in"><h3>Kochi office</h3><span class="role">Branch office</span>
+          <address>Door No. 50/875-A, Mukkottil Temple Road<br>Poonithura, Petta Junction, Maradu<br>Ernakulam, Kerala <span class="nw">682 038</span></address>
+          <dl><dt>Phone</dt><dd><a class="nw" href="tel:+919400705728">+91 94007 05728</a></dd><dt>Email</dt><dd><a href="mailto:manoj@cyriacassociates.com">manoj@cyriacassociates.com</a></dd></dl>
+        </div>
+        <div class="map" data-map="kochi"></div>
+        <a class="maplink" data-maplink="kochi" href="#">Open in Google Maps</a>
+      </article>
+    </div>
+    <div class="hours"><span><b>Business hours</b></span><span>Monday to Friday: <span class="nw">9:00 AM to 6:00 PM</span></span><span>Saturday: <span class="nw">9:00 AM to 1:00 PM</span></span></div>
+  </div></section>
+  <section class="band"><div class="wrap contact">
+    <div>
+      <h2>Write to us</h2>
+      <p class="lead" style="margin-top:14px">Tell us briefly what you need: the entity, the financial or tax year, and any notice or deadline.</p>
+      <div class="direct" id="direct"></div>
+    </div>
+    <form id="form" novalidate>
+      <div class="f"><label for="cName">Your name <i>*</i></label><input id="cName" required autocomplete="name"></div>
+      <div class="f"><label for="cOrg">Organisation</label><input id="cOrg" autocomplete="organization"></div>
+      <div class="f"><label for="cEmail">Email <i>*</i></label><input id="cEmail" type="email" required autocomplete="email"></div>
+      <div class="f"><label for="cPhone">Phone</label><input id="cPhone" type="tel" autocomplete="tel"></div>
+      <div class="f"><label for="cOffice">Office</label><select id="cOffice"><option value="jim@cyriacassociates.com">Thiruvananthapuram</option><option value="manoj@cyriacassociates.com">Kochi</option></select></div>
+      <div class="f"><label for="cTopic">Subject</label><select id="cTopic"></select></div>
+      <div class="f full"><label for="cMsg">Message <i>*</i></label><textarea id="cMsg" required></textarea></div>
+      <div class="fbtn"><button class="btn b" type="submit">Send enquiry</button><span class="note" id="fnote">Your message opens in your own email app; nothing is stored on this site.</span></div>
+      <div class="out" id="out" aria-live="polite"><strong>Your email is ready</strong><pre id="outText"></pre>
+        <div class="row"><a class="btn b" id="mailLink" href="#">Open in email app</a><button class="btn b" type="button" id="copyBtn">Copy text</button></div>
+        <span class="note">If your email app does not open, copy the text and send it to the address shown.</span></div>
+    </form>
+  </div></section>
+</div>
+</main>
+
+<section class="band closing" id="closing"><div class="wrap">
+  <div><h2>Speak to a partner</h2><p>Write or call either office and a partner will respond to you directly.</p></div>
+  <a class="btn w" href="#contact">Contact us</a>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div class="cols">
+    <div><span class="flogo"><img src="logo.png" alt="CA India" width="61" height="46"></span>
+      <h4>Cyriac &amp; Associates</h4><p>Chartered Accountants<br>Established 2012</p></div>
+    <div><h4>Services</h4><ul data-fill="fsvc"></ul></div>
+    <div><h4>Firm</h4><ul><li><a href="#about">About us</a></li><li><a href="#partners">Partners</a></li><li><a href="#blog">Blog and insights</a></li><li><a href="#contact">Contact us</a></li></ul></div>
+    <div><h4>Reach us</h4>
+      <p>195C, Sree Chithra Nagar B Lane, Kowdiar<br>Thiruvananthapuram 695 003<br><a href="tel:+919947445870">+91 99474 45870</a></p>
+      <p style="margin-top:14px">Door No. 50/875-A, Mukkottil Temple Road<br>Poonithura, Petta Junction<br>Maradu, Ernakulam, Kerala 682 038<br><a href="tel:+919400705728">+91 94007 05728</a></p></div>
+  </div>
+  <div class="base">
+    <p>This website provides information about the firm only. It is not an advertisement or a solicitation of work, in line with the guidelines of the Institute of Chartered Accountants of India. Nothing here is professional advice; please consult us on your specific facts.</p>
+    <p>&copy; 2026 Cyriac &amp; Associates, Chartered Accountants.</p>
+  </div>
+</div></footer>
+
+<a class="wa" href="https://wa.me/919947445870" aria-label="Message us on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5 2.4 3.7 5.8 5.2c2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.3z"/></svg></a>
+
+<script>
+{
+const I={
+  audit:'<rect x="11" y="8" width="22" height="28" rx="2"/><path d="M17 8V6h10v2"/><path d="M16 22l4 4 8-9"/>',
+  support:'<rect x="7" y="14" width="30" height="22" rx="2"/><path d="M16 14v-4h12v4M7 24h30M20 24v4h4v-4"/>',
+  report:'<path d="M8 36h28"/><rect x="11" y="22" width="5" height="11"/><rect x="19.5" y="14" width="5" height="19"/><rect x="28" y="8" width="5" height="25"/>',
+  tax:'<path d="M12 6h16l6 6v26H12z"/><path d="M28 6v6h6"/><path d="M18 20h10M18 25h10M18 30h6"/>',
+  company:'<path d="M8 37h28M11 37V17h22v20"/><path d="M8 17l14-9 14 9"/><path d="M16 22v10M22 22v10M28 22v10"/>',
+  shield:'<path d="M22 6l13 5v10c0 8-6 13-13 16-7-3-13-8-13-16V11z"/><path d="M16 21l4 4 8-8"/>',
+  star:'<path d="M22 7l4.5 9.5L37 18l-7.5 7.3L31.3 36 22 31l-9.3 5 1.8-10.7L7 18l10.5-1.5z"/>',
+  person:'<circle cx="22" cy="15" r="6"/><path d="M10 36c1-7 6-10 12-10s11 3 12 10"/>',
+  team:'<circle cx="15" cy="16" r="5"/><circle cx="30" cy="17" r="4"/><path d="M5 35c1-6 5-9 10-9s9 3 10 9M27 26c5 0 9 2 10 8"/>',
+  clock:'<circle cx="22" cy="22" r="14"/><path d="M22 14v8l6 4"/>',
+  phone:'<path d="M14 8h6l2 7-4 2c1.5 3.5 4 6 7 7l2-4 7 2v6c0 2-2 4-4 4C19 32 12 25 10 12c0-2 2-4 4-4z"/>',
+  mail:'<rect x="7" y="11" width="30" height="22" rx="2"/><path d="M8 13l14 11 14-11"/>',
+  globe:'<circle cx="22" cy="22" r="14"/><path d="M8 22h28M22 8c5 5 5 23 0 28M22 8c-5 5-5 23 0 28"/>',
+  pin:'<path d="M22 38s11-10 11-19a11 11 0 0 0-22 0c0 9 11 19 11 19z"/><circle cx="22" cy="19" r="4"/>'
+};
+const ic=k=>`<svg viewBox="0 0 44 44" aria-hidden="true" fill="none" stroke="#1b5a8c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const fill=(k,h)=>document.querySelectorAll(`[data-fill="${k}"]`).forEach(e=>e.innerHTML=h);
+const ticks=(a,two)=>`<ul class="ticks${two?' cols2':''}">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+
+const services=[
+ {id:"assurance",icon:"audit",t:"Assurance Services",s:"Audit and assurance that meets regulatory requirements and helps management identify, control and manage risk.",pts:["Statutory audit","Internal audit","Tax audit","Management audit"],
+  intro:"With wider shareholding and more demanding reporting, the audit function has become a cornerstone of well-run organisations. An audit today is not only a matter of regulatory compliance; it is also a tool for identifying, controlling and managing business risk.",
+  secs:[{h:"Our services include",two:1,l:["Statutory audit under the Companies Act, 2013","Tax audit","Internal audit","Management audit","Limited scope reviews","Audit under International Financial Reporting Standards (IFRS)","Pre-audit compilations","Revenue audit","Expenditure audit","Audit of government bodies, societies and trusts","Utilisation and other certificates"]}]},
+ {id:"business-support",icon:"support",t:"Controllership and Business Support",s:"Reliable, timely accounting and compliance support that frees management to focus on the business.",pts:["Accounting services","Payroll advisory","Compliance filings","Secretarial support"],
+  intro:"Businesses rely on accurate, relevant and timely accounting information for strategic decisions, and a sound accounting and finance function strengthens corporate governance. For newly established businesses, outsourcing the finance function releases management time to build the business faster.",
+  secs:[{h:"Our services include",l:["Accounting, payment processing and bank reconciliation","Formulating accounting systems and procedures","Drawing up accounting and finance manuals","Support with cash flow, budgeting and operations management","Payroll advisory, processing and disbursement","Monthly tax remittances and filings under the various tax laws","Remittances and filings under labour laws","Secretarial assistance for board and general meeting minutes and statutory filings with the Registrar of Companies","Advisory under the Companies Act, 2013 on managerial remuneration, shareholding structures, shareholders' agreements, demergers and amalgamations"]}]},
+ {id:"management-accounting",icon:"report",t:"Management Accounting and Reporting",s:"Management information that gives every level of the organisation the data it needs to decide on time.",pts:["MIS design","Cost centre analysis","Monthly reporting","Performance analysis"],
+  intro:"Reliable and timely management reporting, carrying the essential data for all levels of management, helps an organisation make the right decisions at the right time.",
+  secs:[{h:"Our services include",l:["Design and implementation of management information systems","Business process re-engineering","Profit centre and cost centre reporting, so management can see the performance of each operation","Department-wise profit and loss accounts","Monthly reporting on variances, with the constraints behind them and measures to address them","Support in implementing cost reduction and performance improvement measures","Customer segment reporting, including profit or loss and margin by segment","Measures for timely realisation of receivables","Frameworks for internal and external benchmarking","Risk-based internal reviews of specific areas of the business at management's request"]}]},
+ {id:"taxation",icon:"tax",t:"Taxation Services",s:"Direct and indirect tax compliance, advisory and representation for businesses and individuals.",pts:["Corporate tax","International tax","Transfer pricing","GST"],
+  intro:"Tax laws are complex and change frequently, so businesses need to be proactive in both planning and compliance. We advise on the tax position before transactions are entered into, attend to compliance on time, and represent clients before the authorities.",
+  secs:[
+   {h:"Corporate income tax and withholding taxes",l:["Advice on deductions, exemptions and the structuring of transactions","Transaction advisory for takeovers, amalgamations and demergers","Advance tax computations and preparation and filing of tax returns","Tax audits","TDS and TCS compliance, certificates and quarterly statements","Representation in assessments and appeals, including strategy and drafting"]},
+   {h:"International tax",sub:"Businesses and individuals operating across borders need to understand the relief available under Double Taxation Avoidance Agreements (DTAA) so that the same income is not taxed twice.",l:["Advisory under the DTAAs between India and other countries","Withholding tax obligations on payments to non-residents, including remittance certificates","Tax implications for expatriates and non-resident Indians","Tax on property transactions and inheritances involving non-residents"]},
+   {h:"Transfer pricing",l:["Transfer pricing advisory","Transfer pricing studies and documentation","Litigation support and representation before the tax authorities"]},
+   {h:"Personal and executive taxation",l:["Advice on deductions, rebates and exemptions and the choice of tax regime","Salary structuring","Filing of tax returns","Representation before the tax authorities"]},
+   {h:"Goods and Services Tax",l:["Registration","Advice on applicability, classification and input tax credit","Periodical returns, annual returns and reconciliations","Assistance during audits and assessments","Appeals and representation before the authorities and the Appellate Tribunal","Legacy VAT matters"]}]},
+ {id:"regulatory",icon:"company",t:"Regulatory and Business Set-up",s:"Company registration, corporate law compliance, exchange control and valuation services.",pts:["Company registration","RoC compliance","FEMA advisory","Business valuation"],
+  intro:"We assist businesses from incorporation onwards: choosing the right structure, registering it, and keeping it compliant with corporate and exchange control law.",
+  secs:[
+   {h:"Company registration",l:["Advice on operating through a limited liability company and the level of capitalisation","Name approval and incorporation with the Registrar of Companies","Drafting the Memorandum and Articles of Association","Statutory registrations under other laws","Registration of STPI, EOU and SEZ units"]},
+   {h:"Exchange control services",sub:"Exchange control law governs cross-border transactions and the movement of foreign exchange.",l:["Advisory under the Foreign Exchange Management Act, 1999","Statutory filings with, and approvals from, the Reserve Bank of India"]},
+   {h:"Business valuation",sub:"Our valuations rest on objective, in-depth analysis that identifies the specific value drivers of a business and helps the parties negotiate and conclude a transaction.",l:["Valuation of businesses and shares","Share swap ratios in restructuring"]}]},
+ {id:"nri",icon:"globe",t:"NRI Services",s:"Tax, exchange control and compliance support for non-resident Indians and their families in India.",pts:["Residential status and tax returns","Property sale and TDS","Repatriation certificates","Double taxation relief"],
+  intro:"Non-resident Indians and persons of Indian origin have to deal with Indian tax and exchange control rules alongside the laws of the country where they live. We act as a single point of contact in India: we determine the correct tax position, attend to the filings, coordinate with banks and overseas advisers, and see each transaction through to the remittance of funds.",
+  secs:[
+   {h:"Residential status and income tax returns",sub:"Tax liability in India depends first on residential status, which has to be determined afresh each year from the number of days spent in India.",l:["Determination of residential status as resident, not ordinarily resident or non-resident","Advice on which Indian and foreign income is taxable in India","Preparation and filing of Indian income tax returns","Advance tax computations and claims for refund of excess tax deducted","Replies to notices and representation in assessments and appeals","Planning for a change of residence, whether leaving India or returning","Disclosure of foreign assets and income by returning residents"]},
+   {h:"Sale and purchase of property in India",sub:"Tax must be deducted at source when a non-resident sells property in India, often at a rate well above the seller's actual liability unless a certificate is obtained in advance.",l:["Computation of capital gains on sale of land, houses and apartments","Applications for lower or nil deduction of tax at source before the sale","Advice on exemptions available on reinvestment of sale proceeds","Guidance to buyers on deducting and depositing tax and filing the related statements","Tax treatment of inherited and gifted property, including agricultural land","Joint ownership between resident and non-resident family members"]},
+   {h:"Repatriation and remittances",l:["Accountant's certificates and remittance declarations for transfer of funds abroad (formerly Forms 15CA and 15CB)","Repatriation of sale proceeds, inheritance and balances in NRO accounts within the permitted limits","Advice on NRE, NRO and FCNR accounts and the tax treatment of each","Gifts and remittances to family abroad by resident relatives under the Liberalised Remittance Scheme, including tax collected at source","Coordination with authorised dealer banks on documentation"]},
+   {h:"Relief from double taxation",sub:"Where the same income is taxable in India and in the country of residence, relief is usually available under the tax treaty between the two countries.",l:["Advice under the Double Taxation Avoidance Agreements between India and the country of residence","Documentation needed to claim treaty benefits in India","Foreign tax credit claims in Indian returns","Taxation of salary, share-based awards, dividends, interest and pensions earned across borders","Working alongside tax advisers in the country of residence"]},
+   {h:"FEMA and investments in India",l:["Advice under the Foreign Exchange Management Act, 1999 on acquiring and holding property in India","Investment by non-residents in Indian companies, firms and securities","Redesignation of bank accounts and investments on change of residential status","Regulatory filings, and compounding applications where past contraventions need to be regularised"]},
+   {h:"Estates, certificates and family matters",l:["Tax and remittance matters arising on inheritance, where heirs or the deceased lived abroad","Net worth certificates and financial statements for visa, immigration and overseas study applications","Assistance with PAN and other registrations","Ongoing compliance for parents and family members resident in India"]}]}
+];
+const svcCard=s=>`<li>${ic(s.icon)}<h3>${esc(s.t)}</h3><p>${esc(s.s)}</p><ul class="pts">${s.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><a class="more" href="#svc-${s.id}">Learn more</a></li>`;
+fill('svcHome',services.map(svcCard).join(''));
+fill('svcAll',services.map(svcCard).join(''));
+fill('fsvc',services.map(s=>`<li><a href="#svc-${s.id}">${esc(s.t)}</a></li>`).join(''));
+
+const vals=[["star","Dependable quality","Work that is reviewed, documented and delivered to a consistent standard."],["clock","Timeliness","Statutory due dates planned from the start, with document requests issued early."],["shield","Integrity and independence","Objective opinions, in line with the ICAI Code of Ethics."],["person","Partner-led","Direct access to the partner responsible for your work."]];
+fill('vals',vals.map(([k,t,d])=>`<li>${ic(k)}<div><b>${esc(t)}</b><span>${esc(d)}</span></div></li>`).join(''));
+const values=[["star","Excellence","A commitment to delivering work of the highest quality."],["shield","Integrity","Unwavering ethical standards in all our dealings."],["person","Client focus","Understanding each client's needs and responding to them."],["team","Teamwork","A collaborative approach, within the firm and with the client's own team."]];
+fill('values',values.map(([k,t,d])=>`<li>${ic(k)}<h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join(''));
+
+const partners=[
+ {ini:"JC",img:"jim.jpg",n:"CA Jim Cyriac",q:"B.Com, FCA",yrs:18,ph:"+91 99474 45870",tel:"+919947445870",em:"jim@cyriacassociates.com",off:"Thiruvananthapuram",
+  short:"Fellow Chartered Accountant with a background in Big Four firms and in fund accounting in the Middle East. Works mainly in audit, taxation and cross-border matters.",
+  bio:["CA Jim Cyriac is a Fellow Member of the Institute of Chartered Accountants of India, with 18 years of experience in accounting, auditing and consulting.",
+   "Before joining the firm he worked for several years with Big Four firms, and as a manager in fund accounting with major fund administration companies in the Middle East.",
+   "He is based at the Thiruvananthapuram office. His work covers statutory and internal audits of companies, government bodies and institutions, direct and indirect taxation, representation in assessments and appeals, and tax matters involving non-residents."]},
+ {ini:"MT",img:"manoj.jpg",n:"CA Manoj T G",q:"B.Com, FCA",yrs:23,ph:"+91 94007 05728",tel:"+919400705728",em:"manoj@cyriacassociates.com",off:"Kochi",
+  short:"Fellow Chartered Accountant with a background in Big Four firms and in corporate finance. Works mainly in accounting, management reporting, audit and taxation.",
+  bio:["CA Manoj T G is a Fellow Member of the Institute of Chartered Accountants of India, with 23 years of experience across the finance function.",
+   "Before joining the firm he worked for several years with Big Four firms, and in finance roles with large corporates in the manufacturing, infrastructure and telecommunications sectors.",
+   "He is based at the Kochi office. His work covers accounting and controllership, management reporting, audit and taxation for clients in a range of industries."]}
+];
+fill('partners',partners.map(p=>`<article class="pcard"><div class="side"><img class="photo" src="${p.img}" alt="${esc(p.n)}" width="480" height="600"><h3>${esc(p.n)}</h3><p class="q">${esc(p.q)}</p><dl><div><dt>Office</dt><dd>${p.off}</dd></div><div><dt>Phone</dt><dd><a class="nw" href="tel:${p.tel}">${p.ph}</a></dd></div><div><dt>Email</dt><dd><a href="mailto:${p.em}">${p.em}</a></dd></div></dl></div><div class="bio">${p.bio.map(b=>`<p>${esc(b)}</p>`).join('')}</div></article>`).join(''));
+fill('pmini',partners.map(p=>`<article><img class="photo" src="${p.img}" alt="${esc(p.n)}" width="480" height="600"><div><h3>${esc(p.n)}</h3><span class="note">${esc(p.q)} · ${p.off} office</span><p>${esc(p.short)}</p><a class="more" style="display:inline-block" href="#partners">Read profile</a></div></article>`).join(''));
+
+const P=(...a)=>a.map(x=>`<p>${x}</p>`).join('');
+const posts=[
+ {id:"income-tax-act-2025",tag:"Income tax",t:"The Income-tax Act, 2025 is now in force: what has changed",x:"The new Act replaced the 1961 Act from 1 April 2026. Rates are unchanged, but the language, the section numbers and the idea of a single “tax year” are new.",
+  b:P("The Income-tax Act, 2025 came into force on 1 April 2026, replacing the Income-tax Act, 1961 after more than six decades. The new Act is largely a simplification exercise: it rewrites and reorganises the law, but it was not intended to change tax policy or tax rates.")
+   +`<h3>One “tax year”</h3>`+P("The familiar pair of “previous year” and “assessment year” has gone. Income is now earned and assessed by reference to a single tax year running from 1 April to 31 March. The first is Tax Year 2026-27.")
+   +`<h3>Two Acts side by side</h3>`+P("Income earned up to 31 March 2026 continues to be governed by the 1961 Act. Returns for Assessment Year 2026-27, and all assessments, appeals and penalties for earlier years, therefore still refer to the old sections. Businesses and advisers will be working with both Acts for several years.")
+   +`<h3>What to do</h3>`+ticks(["Update section references in agreements, invoices, board notes and accounting software","Check which Act applies before replying to any notice","Use the department's official section mapping when moving from old to new references"])},
+ {id:"new-tds-sections-and-forms",tag:"Income tax",t:"New TDS sections and form numbers from Tax Year 2026-27",x:"TDS provisions are now gathered in sections 392 to 394, and everyday forms such as 16, 16A, 26AS and 15CB have new numbers.",
+  b:P("Under the 1961 Act, TDS provisions were spread across sections 192 to 194T. The 2025 Act gathers them into three sections: section 392 for salary, section 393 for all other payments (set out in tables for residents, non-residents and others), and section 394 for TCS. Rates and thresholds are broadly unchanged; it is the references that have moved.")
+   +P("The Income-tax Rules, 2026 have also renumbered the forms. The more common ones are:")
+   +`<div class="scroll"><table><thead><tr><th>Purpose</th><th>Old form</th><th>New form</th></tr></thead><tbody>${[["Salary TDS certificate","16","130"],["Non-salary TDS certificate","16A","131"],["Quarterly TDS statement, salary","24Q","138"],["Quarterly TDS statement, residents","26Q","140"],["Quarterly TDS statement, non-residents","27Q","144"],["Declaration for nil deduction","15G / 15H","121"],["Lower or nil deduction application","13","128"],["TDS on property, rent and similar","26QB to 26QE","141"],["Foreign remittance declaration","15CA","145"],["Accountant's certificate for remittance","15CB","146"],["Annual tax statement","26AS","168"]].map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+   +P("Deductors should make sure that payroll and accounting software, challan references and certificate formats have been updated, and that staff know which form applies to payments made before and after 1 April 2026.")},
+ {id:"finance-act-2026",tag:"Income tax",t:"Finance Act, 2026: changes individuals and investors should know",x:"Slabs were left alone, but the Budget changed the revised-return deadline, share buyback taxation, STT on derivatives and several penalty provisions.",
+  b:P("The Union Budget presented on 1 February 2026 left personal income tax slabs and rates unchanged. The changes that matter are in compliance timelines, investor taxation and penalties.")
+   +ticks(["Revised returns: the time limit for filing a revised return moves from 31 December to 31 March","Share buybacks: proceeds are taxed in the shareholder's hands as capital gains rather than as dividend, with a higher rate for promoters","Derivatives: Securities Transaction Tax on futures rises to 0.05% and on options to 0.15%","Motor accident compensation: interest awarded by a Motor Accident Claims Tribunal is exempt","Prosecution: maximum terms of imprisonment for several offences are reduced, as part of a wider move to decriminalise","Under-reporting: immunity from penalty and prosecution is available where tax and interest are paid in time and no appeal is filed","Crypto-assets: new penalties apply for failing to furnish, or inaccurately furnishing, the prescribed statements"])
+   +P("The Act also introduced a disclosure scheme for small taxpayers with undisclosed foreign assets, and rationalised certain TCS rates. Taxpayers with foreign assets, share buybacks or derivative trading during the year should review their position before filing.")},
+ {id:"gst-council-57-penalties",tag:"GST",t:"57th GST Council meeting: a move away from arrest and prosecution",x:"The Council has recommended removing arrest powers, raising the prosecution threshold to ₹5 crore and reducing several penalties.",
+  b:P("The GST Council held its 57th meeting on 8 October 2026. Its recommendations on enforcement mark a clear shift in approach. They take effect only when the law is amended and the notifications are issued, so the present provisions continue until then.")
+   +`<h3>Arrest and prosecution</h3>`+ticks(["Section 69 of the CGST Act, which provides for arrest, is to be omitted","The monetary threshold for prosecution is to rise from ₹1 crore to ₹5 crore","The list of offences in section 132 is to be narrowed"])
+   +`<h3>Penalties and notices</h3>`+ticks(["The general penalty under section 125 is to fall from ₹25,000 to ₹10,000","No show cause notice where the tax involved is below ₹10,000","The ₹10,000 minimum penalty in non-fraud cases is to be removed","A reduced penalty where tax and interest are paid promptly after the order","A cap on the pre-deposit for appeals against orders involving only penalty"])
+   +P("Businesses with pending notices or investigations should follow the amendments closely, since some of the relief is intended to apply to proceedings that are already under way.")},
+ {id:"gst-itc-and-refunds",tag:"GST",t:"GST: wider input tax credit and faster refunds on the way",x:"Blocked credits on insurance, catering and other items are to be relaxed, and most export and inverted-duty refunds are to be sanctioned provisionally at 90%.",
+  b:P("Alongside the enforcement changes, the 57th GST Council meeting recommended significant relief on input tax credit and refunds. These too await formal notification.")
+   +`<h3>Input tax credit</h3>`+ticks(["Restrictions under section 17(5) are to be lifted for outdoor catering, health and life insurance, telecom towers, pipelines laid outside the factory, free samples, and goods destroyed or written off on expiry","Credit within the same line of business for restaurants, hotels and fitness services","Credit under the margin scheme for second-hand vehicles, other than on the vehicles themselves"])
+   +`<h3>Refunds</h3>`+ticks(["90% of refund claims for zero-rated supplies and inverted duty structure to be sanctioned provisionally on a system-based risk evaluation","Acknowledgement or deficiency memo within 10 days instead of 15","Refund of accumulated credit on input services under inverted duty structure, for credit availed on or after 1 November 2026","Refund of credit on capital goods, spread over 60 months, for credit availed on or after 1 April 2027"])
+   +`<h3>Compliance</h3>`+ticks(["Late fee waiver for taxpayers with turnover up to ₹5 crore who file by the end of the month","E-invoicing to extend to reverse charge supplies and imported services for turnover of ₹5 crore and above","A new mechanism for amending liability and credit in returns, proposed from April 2027"])},
+ {id:"gstat-appeals",tag:"GST",t:"GST Appellate Tribunal: second appeals are now a practical remedy",x:"With the Tribunal functioning and e-filing mandatory, taxpayers should check the limitation for every first appellate order.",
+  b:P("For several years after GST was introduced, taxpayers who lost a first appeal had no Tribunal to go to. The Goods and Services Tax Appellate Tribunal (GSTAT) is now functioning, and appeals must be filed electronically on its portal.")
+   +P("For the backlog of orders communicated before 1 April 2026, the Government fixed a special window. The original last date of 30 June 2026 was extended to 31 July 2026 after technical difficulties on the portal during the final rush of filings.")
+   +P("For orders communicated since April 2026, the ordinary time limit under section 112 of the CGST Act applies, counted from the date the order is communicated.")
+   +`<h3>What to do</h3>`+ticks(["Keep a register of first appellate and revisional orders with their dates of communication","Decide early whether to appeal, and do not wait for the last week","Keep the pre-deposit, certified copies and authorisation ready before starting the online filing","Where the backlog window was missed, take advice on the options available"])}
+];
+const postCard=p=>`<article><span class="tag">${p.tag}</span><h3>${esc(p.t)}</h3><p>${esc(p.x)}</p><span class="meta">Cyriac &amp; Associates · December 2026</span><a class="more" href="#post-${p.id}">Read article</a></article>`;
+fill('postsAll',posts.map(postCard).join(''));
+fill('postsHome',[posts[0],posts[3],posts[4]].map(postCard).join(''));
+
+$('cTopic').innerHTML=['General enquiry',...services.map(s=>s.t)].map(t=>`<option>${esc(t)}</option>`).join('');
+$('direct').innerHTML=[["phone","Thiruvananthapuram","+91 99474 45870","tel:+919947445870"],["phone","Kochi","+91 94007 05728","tel:+919400705728"],["mail","Email","jim@cyriacassociates.com","mailto:jim@cyriacassociates.com"]].map(([k,l,v,h])=>`<div>${ic(k)}<p><span>${esc(l)}</span><a href="${h}">${esc(v)}</a></p></div>`).join('');
+
+/* maps */
+const maps={
+ tvm:{name:"Cyriac & Associates, Kowdiar",link:"https://www.google.com/maps?cid="+BigInt("0xeb3ad63ee4598065").toString(),embed:"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3945.752041582681!2d76.9571703!3d8.5234377!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05bbde9d34c953%3A0xeb3ad63ee4598065!2sCyriac%20%26%20Associates%20Chartered%20Accountants!5e0!3m2!1sen!2sin"},
+ kochi:{name:"Cyriac & Associates, Kochi office",link:"https://www.google.com/maps?q=9.948027610778809,76.33522033691406&z=17&hl=en",embed:"https://www.google.com/maps?q=9.948027610778809,76.33522033691406&z=17&hl=en&output=embed"}
+};
+const canEmbed=/^https?:$/.test(location.protocol)&&!/claude|anthropic/i.test(location.hostname);
+for(const [k,m] of Object.entries(maps)){
+  document.querySelectorAll(`[data-maplink="${k}"]`).forEach(a=>a.href=m.link);
+  document.querySelectorAll(`[data-map="${k}"]`).forEach(d=>{
+    d.innerHTML=`${ic('pin')}<b>${esc(m.name)}</b><a class="btn l" href="${m.link}">View on Google Maps</a>`;
+    if(canEmbed){const f=document.createElement('iframe');f.loading='lazy';f.title='Map: '+m.name;f.referrerPolicy='no-referrer-when-downgrade';f.src=m.embed;d.appendChild(f)}
+  });
+}
+
+/* colonnade */
+{
+  const st='stroke="#ffffff" fill="none" stroke-width="1.2"';
+  let o=`<g opacity=".22">`;
+  const L=90,R=780,base=548,n=6,cw=56,gap=(R-L-n*cw)/(n-1),top=210;
+  o+=`<path d="M${L-30} 150 L${(L+R)/2} 60 L${R+30} 150 Z" ${st}/><path d="M${L+20} 142 L${(L+R)/2} 82 L${R-20} 142" ${st}/>`;
+  o+=`<rect x="${L-30}" y="150" width="${R-L+60}" height="22" ${st}/><rect x="${L-22}" y="172" width="${R-L+44}" height="26" ${st}/><rect x="${L-16}" y="198" width="${R-L+32}" height="12" ${st}/>`;
+  for(let i=0;i<14;i++){const x=L-14+i*((R-L+28)/13);o+=`<rect x="${x}" y="176" width="10" height="18" ${st}/>`}
+  for(let i=0;i<n;i++){
+    const x=L+i*(cw+gap);
+    o+=`<rect x="${x-6}" y="${top}" width="${cw+12}" height="10" ${st}/><rect x="${x-2}" y="${top+10}" width="${cw+4}" height="8" ${st}/><rect x="${x}" y="${top+18}" width="${cw}" height="${base-58-top-18}" ${st}/>`;
+    for(let f=1;f<5;f++)o+=`<line x1="${x+f*cw/5}" y1="${top+24}" x2="${x+f*cw/5}" y2="${base-64}" ${st}/>`;
+    o+=`<rect x="${x-4}" y="${base-58}" width="${cw+8}" height="8" ${st}/><rect x="${x-8}" y="${base-50}" width="${cw+16}" height="10" ${st}/>`;
+  }
+  o+=`<rect x="${L-40}" y="${base-40}" width="${R-L+80}" height="12" ${st}/><rect x="${L-56}" y="${base-28}" width="${R-L+112}" height="12" ${st}/><rect x="${L-72}" y="${base-16}" width="${R-L+144}" height="16" ${st}/></g>`;
+  document.querySelectorAll('svg.cols').forEach(s=>s.innerHTML=o);
+}
+
+/* routing */
+const burger=$('burger'),menu=$('menu');
+const route=()=>{
+  let h=(location.hash||'#home').slice(1),view=h,nav=h;
+  if(h.startsWith('svc-')){
+    const s=services.find(x=>x.id===h.slice(4));
+    if(s){view='svc';nav='services';$('svcTitle').textContent=s.t;$('svcLead').textContent=s.s;
+      $('svcBody').innerHTML=`<p class="intro">${esc(s.intro)}</p>`+s.secs.map(c=>`<h3>${esc(c.h)}</h3>${c.sub?`<p class="sub">${esc(c.sub)}</p>`:''}${c.l.length?ticks(c.l,c.two):''}`).join('');
+      $('svcNav').innerHTML=`<h4>All services</h4>`+services.map(x=>`<a href="#svc-${x.id}"${x.id===s.id?' class="cur"':''}>${esc(x.t)}</a>`).join('');
+    }else view='services';
+  }else if(h.startsWith('post-')){
+    const p=posts.find(x=>x.id===h.slice(5));
+    if(p){view='post';nav='blog';$('postTitle').textContent=p.t;$('postMeta').textContent=`${p.tag} · Cyriac & Associates · December 2026`;$('postBody').innerHTML=`<p style="font-size:19px;color:#14202f">${esc(p.x)}</p>`+p.b}else view='blog';
+  }
+  if(!document.querySelector(`[data-view="${view}"]`)){view='home';nav='home'}
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.dataset.view===view));
+  document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav===nav));
+  $('closing').style.display=view==='contact'?'none':'';
+  menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
+  window.scrollTo(0,0);
+};
+window.addEventListener('hashchange',route);route();
+burger.addEventListener('click',()=>{const on=menu.classList.toggle('open');burger.setAttribute('aria-expanded',on)});
+
+/* contact form */
+const out=$('out'),outText=$('outText'),mail=$('mailLink'),note=$('fnote');
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const bad=['cName','cEmail','cMsg'].filter(id=>!$(id).checkValidity()||!v(id));
+  if(bad.length){note.textContent='Please fill in your name, a valid email and your message.';note.style.color='#b42318';$(bad[0]).focus();out.classList.remove('on');return}
+  note.textContent='Your message opens in your own email app; nothing is stored on this site.';note.style.color='';
+  const to=v('cOffice');
+  const subject=`${v('cTopic')}: enquiry from ${v('cName')}${v('cOrg')?' ('+v('cOrg')+')':''}`;
+  const body=`${v('cMsg')}\n\n${v('cName')}${v('cOrg')?'\n'+v('cOrg'):''}\n${v('cEmail')}${v('cPhone')?'\n'+v('cPhone'):''}`;
+  outText.textContent=`To: ${to}\nSubject: ${subject}\n\n${body}`;
+  mail.href=`mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  out.classList.add('on');
+});
+$('copyBtn').addEventListener('click',e=>{
+  const b=e.currentTarget;
+  navigator.clipboard.writeText(outText.textContent).then(()=>{b.textContent='Copied'},()=>{b.textContent='Select the text above to copy'});
+  setTimeout(()=>{b.textContent='Copy text'},2500);
+});
+}
+</script>
+</body>
+</html>
